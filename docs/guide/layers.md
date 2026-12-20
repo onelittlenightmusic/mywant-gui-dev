@@ -1,12 +1,14 @@
 # Two layers, two labels
 
 The MyWant GUI is built in two layers, and this site documents both. Every page
-and section says which one it is about with a label.
+and section says which one it is about with a label. A few pages are about the
+engine underneath both, and carry its own label.
 
 | Label | Layer | What it is |
 |---|---|---|
 | <Badge type="tip" text="mywant-gui" /> | The public app | The GUI server, the `mywant-gui` CLI and the web app without the canvas. Open source: [onelittlenightmusic/mywant-gui](https://github.com/onelittlenightmusic/mywant-gui). |
 | <Badge type="warning" text="mywant-guiex" /> | The canvas extension | The canvas (the board), kata, the robot cursor and the bookmarklet. Built as an extension of mywant-gui and installed beside it. |
+| <Badge type="info" text="mywant" /> | The engine | The server the GUI talks to: wants, characters, their minds and what they offer. Open source: [onelittlenightmusic/MyWant](https://github.com/onelittlenightmusic/MyWant). |
 
 ## How the two fit
 

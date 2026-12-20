@@ -11,6 +11,7 @@ export default defineConfig({
       { text: 'Guide', link: '/guide/layers' },
       { text: 'Overlays', link: '/overlays/' },
       { text: 'Extensions', link: '/extensions/' },
+      { text: 'Engine', link: '/engine/minds-and-offers' },
       {
         // The beginner's guides, which link back here from their menus.
         text: 'Guides',
@@ -47,6 +48,12 @@ export default defineConfig({
         items: [
           { text: 'Writing an extension', link: '/extensions/' },
           { text: 'Runtime extensions', link: '/extensions/runtime' },
+        ],
+      },
+      {
+        text: 'Engine',
+        items: [
+          { text: 'Minds and offers', link: '/engine/minds-and-offers' },
         ],
       },
       {
